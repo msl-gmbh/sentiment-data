@@ -28,7 +28,7 @@
     "telegram": true,
     "email": false
   },
-  "last_pending_reminder:naaim": "2026-11-30T20:45:04.885Z",
+  "last_pending_reminder:naaim": "2026-12-02T05:19:31.196Z",
   "last_pending_reminder:concentration_mag7": "2026-11-26T18:03:42.203Z",
   "weekly_status:week:2026-W28": {
     "sent": true,
@@ -291,6 +291,12 @@
   "weekly_status:week:2026-W49": {
     "sent": true,
     "sent_at": "2026-11-30T20:45:04.885Z",
+    "telegram": true,
+    "email": false
+  },
+  "naaim_health:week:2026-W49": {
+    "sent": true,
+    "sent_at": "2026-12-02T05:19:31.196Z",
     "telegram": true,
     "email": false
   }
