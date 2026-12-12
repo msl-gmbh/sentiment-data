@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-11T23:00:03.812Z",
+  "generated_at": "2026-12-12T14:02:24.108Z",
   "highest_level": 3,
-  "cash_deployment": "normal",
+  "cash_deployment": "gestaffelt",
   "existing_positions": "keine_aenderung",
   "market_confirmation": 2.5,
   "hard_data": {
@@ -21,8 +21,8 @@
         "Aktien",
         "USD/FX"
       ],
-      "time_window": "2 Tage",
-      "summary": "Technisches Markt-/Liquiditaetsereignis (US PCE-Daten) in 2 Tagen. Kann kurzfristig Volatilitaet erzeugen.",
+      "time_window": "1 Tage",
+      "summary": "Technisches Markt-/Liquiditaetsereignis (US PCE-Daten) in 1 Tagen. Kann kurzfristig Volatilitaet erzeugen.",
       "what_it_does_not_mean": "Kein Crash-Signal, kein Verkaufssignal, keine Ampelaenderung.",
       "investment_note": "Bestehende Positionen unveraendert. Neues Kapital ggf. gestaffelt einsetzen.",
       "sources": [],
@@ -36,8 +36,8 @@
         "market_confirmation": 2.5,
         "cash_deployment": 4
       },
-      "created_at": "2026-12-11T23:00:03.812Z",
-      "expires_at": "2026-12-18T23:00:03.812Z"
+      "created_at": "2026-12-12T14:02:24.108Z",
+      "expires_at": "2026-12-19T14:02:24.108Z"
     },
     {
       "id": "e9ad758c166507ae",
@@ -50,8 +50,8 @@
         "Aktien",
         "USD/FX"
       ],
-      "time_window": "5 Tage",
-      "summary": "Technisches Markt-/Liquiditaetsereignis (EZB Zinsentscheid) in 5 Tagen. Kann kurzfristig Volatilitaet erzeugen.",
+      "time_window": "4 Tage",
+      "summary": "Technisches Markt-/Liquiditaetsereignis (EZB Zinsentscheid) in 4 Tagen. Kann kurzfristig Volatilitaet erzeugen.",
       "what_it_does_not_mean": "Kein Crash-Signal, kein Verkaufssignal, keine Ampelaenderung.",
       "investment_note": "Bestehende Positionen unveraendert. Neues Kapital ggf. gestaffelt einsetzen.",
       "sources": [],
@@ -65,8 +65,8 @@
         "market_confirmation": 2.5,
         "cash_deployment": 4
       },
-      "created_at": "2026-12-11T23:00:03.812Z",
-      "expires_at": "2026-12-18T23:00:03.812Z"
+      "created_at": "2026-12-12T14:02:24.108Z",
+      "expires_at": "2026-12-19T14:02:24.108Z"
     },
     {
       "id": "c0b03bd4ddcc4604",
@@ -77,8 +77,8 @@
       "assets": [
         "Aktien"
       ],
-      "time_window": "9 Tage",
-      "summary": "Technisches Markt-/Liquiditaetsereignis (MSCI Quarterly Rebalancing) in 9 Tagen. Kann kurzfristig Volatilitaet erzeugen.",
+      "time_window": "8 Tage",
+      "summary": "Technisches Markt-/Liquiditaetsereignis (MSCI Quarterly Rebalancing) in 8 Tagen. Kann kurzfristig Volatilitaet erzeugen.",
       "what_it_does_not_mean": "Kein Crash-Signal, kein Verkaufssignal, keine Ampelaenderung.",
       "investment_note": "Bestehende Positionen unveraendert. Neues Kapital ggf. gestaffelt einsetzen.",
       "sources": [],
@@ -92,8 +92,35 @@
         "market_confirmation": 2.5,
         "cash_deployment": 4
       },
-      "created_at": "2026-12-11T23:00:03.812Z",
-      "expires_at": "2026-12-18T23:00:03.812Z"
+      "created_at": "2026-12-12T14:02:24.108Z",
+      "expires_at": "2026-12-19T14:02:24.108Z"
+    },
+    {
+      "id": "56e2165c27e277de",
+      "level": 3,
+      "type": "cash_deployment_watch",
+      "label": "Cash-Deployment-Watch",
+      "title": "Triple Witching (gr. Optionsverfall)",
+      "assets": [
+        "Aktien"
+      ],
+      "time_window": "5 Tage",
+      "summary": "Technisches Markt-/Liquiditaetsereignis (Triple Witching (gr. Optionsverfall)) in 5 Tagen. Kann kurzfristig Volatilitaet erzeugen.",
+      "what_it_does_not_mean": "Kein Crash-Signal, kein Verkaufssignal, keine Ampelaenderung.",
+      "investment_note": "Bestehende Positionen unveraendert. Neues Kapital ggf. gestaffelt einsetzen.",
+      "sources": [],
+      "score": 15.5,
+      "score_detail": {
+        "asset_relevance": 1,
+        "institutional_flows": 3,
+        "magnitude": 0,
+        "time_window": 2,
+        "source_quality": 3,
+        "market_confirmation": 2.5,
+        "cash_deployment": 4
+      },
+      "created_at": "2026-12-12T14:02:24.108Z",
+      "expires_at": "2026-12-19T14:02:24.108Z"
     },
     {
       "id": "bc192ddd9f6618f1",
@@ -106,8 +133,8 @@
         "Aktien",
         "USD/FX"
       ],
-      "time_window": "9 Tage",
-      "summary": "Technisches Markt-/Liquiditaetsereignis (US PCE-Daten) in 9 Tagen. Kann kurzfristig Volatilitaet erzeugen.",
+      "time_window": "8 Tage",
+      "summary": "Technisches Markt-/Liquiditaetsereignis (US PCE-Daten) in 8 Tagen. Kann kurzfristig Volatilitaet erzeugen.",
       "what_it_does_not_mean": "Kein Crash-Signal, kein Verkaufssignal, keine Ampelaenderung.",
       "investment_note": "Bestehende Positionen unveraendert. Neues Kapital ggf. gestaffelt einsetzen.",
       "sources": [],
@@ -121,35 +148,8 @@
         "market_confirmation": 2.5,
         "cash_deployment": 4
       },
-      "created_at": "2026-12-11T23:00:03.812Z",
-      "expires_at": "2026-12-18T23:00:03.812Z"
-    },
-    {
-      "id": "56e2165c27e277de",
-      "level": 3,
-      "type": "cash_deployment_watch",
-      "label": "Cash-Deployment-Watch",
-      "title": "Triple Witching (gr. Optionsverfall)",
-      "assets": [
-        "Aktien"
-      ],
-      "time_window": "6 Tage",
-      "summary": "Technisches Markt-/Liquiditaetsereignis (Triple Witching (gr. Optionsverfall)) in 6 Tagen. Kann kurzfristig Volatilitaet erzeugen.",
-      "what_it_does_not_mean": "Kein Crash-Signal, kein Verkaufssignal, keine Ampelaenderung.",
-      "investment_note": "Bestehende Positionen unveraendert. Neues Kapital ggf. gestaffelt einsetzen.",
-      "sources": [],
-      "score": 14.5,
-      "score_detail": {
-        "asset_relevance": 1,
-        "institutional_flows": 3,
-        "magnitude": 0,
-        "time_window": 1,
-        "source_quality": 3,
-        "market_confirmation": 2.5,
-        "cash_deployment": 4
-      },
-      "created_at": "2026-12-11T23:00:03.812Z",
-      "expires_at": "2026-12-18T23:00:03.812Z"
+      "created_at": "2026-12-12T14:02:24.108Z",
+      "expires_at": "2026-12-19T14:02:24.108Z"
     },
     {
       "id": "8cdb8ed43e7cf32e",
@@ -170,7 +170,7 @@
           "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html"
         }
       ],
-      "score": 10,
+      "score": 12,
       "score_detail": {
         "asset_relevance": 1,
         "institutional_flows": 0,
@@ -178,10 +178,10 @@
         "time_window": 3,
         "source_quality": 3,
         "market_confirmation": 2.5,
-        "cash_deployment": 0
+        "cash_deployment": 2
       },
-      "created_at": "2026-12-11T23:00:03.812Z",
-      "expires_at": "2026-12-18T23:00:03.812Z"
+      "created_at": "2026-12-12T14:02:24.108Z",
+      "expires_at": "2026-12-19T14:02:24.108Z"
     },
     {
       "id": "e4b48b1fab3c6044",
@@ -202,7 +202,7 @@
           "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html"
         }
       ],
-      "score": 10,
+      "score": 12,
       "score_detail": {
         "asset_relevance": 1,
         "institutional_flows": 0,
@@ -210,10 +210,10 @@
         "time_window": 3,
         "source_quality": 3,
         "market_confirmation": 2.5,
-        "cash_deployment": 0
+        "cash_deployment": 2
       },
-      "created_at": "2026-12-11T23:00:03.812Z",
-      "expires_at": "2026-12-18T23:00:03.812Z"
+      "created_at": "2026-12-12T14:02:24.108Z",
+      "expires_at": "2026-12-19T14:02:24.108Z"
     },
     {
       "id": "cb5fe00d22d10223",
@@ -234,7 +234,7 @@
           "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html"
         }
       ],
-      "score": 10,
+      "score": 12,
       "score_detail": {
         "asset_relevance": 1,
         "institutional_flows": 0,
@@ -242,14 +242,14 @@
         "time_window": 3,
         "source_quality": 3,
         "market_confirmation": 2.5,
-        "cash_deployment": 0
+        "cash_deployment": 2
       },
-      "created_at": "2026-12-11T23:00:03.812Z",
-      "expires_at": "2026-12-18T23:00:03.812Z"
+      "created_at": "2026-12-12T14:02:24.108Z",
+      "expires_at": "2026-12-19T14:02:24.108Z"
     }
   ],
   "noise_filtered": 13,
   "notifications": {
-    "telegram_sent": 1
+    "telegram_sent": 0
   }
 }
