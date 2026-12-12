@@ -9,7 +9,7 @@
     "sent": true,
     "sent_at": "2026-06-29T17:48:52.759Z"
   },
-  "last_pending_reminder:putcall": "2026-12-04T16:36:42.017Z",
+  "last_pending_reminder:putcall": "2026-12-12T01:04:50.145Z",
   "monthly_concentration:month:2026-07": {
     "sent": true,
     "sent_at": "2026-07-01T16:43:06.737Z",
@@ -28,8 +28,8 @@
     "telegram": true,
     "email": false
   },
-  "last_pending_reminder:naaim": "2026-12-11T01:00:55.857Z",
-  "last_pending_reminder:concentration_mag7": "2026-12-04T16:36:42.017Z",
+  "last_pending_reminder:naaim": "2026-12-12T01:04:50.145Z",
+  "last_pending_reminder:concentration_mag7": "2026-12-12T01:04:50.145Z",
   "weekly_status:week:2026-W28": {
     "sent": true,
     "sent_at": "2026-07-06T17:55:33.648Z",
