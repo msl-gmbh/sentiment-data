@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T05:51:12.934Z",
+  "generated_at": "2026-12-13T21:03:12.338Z",
   "highest_level": 3,
   "cash_deployment": "gestaffelt",
   "existing_positions": "keine_aenderung",
@@ -21,8 +21,8 @@
         "Aktien",
         "USD/FX"
       ],
-      "time_window": "1 Tage",
-      "summary": "Technisches Markt-/Liquiditaetsereignis (US PCE-Daten) in 1 Tagen. Kann kurzfristig Volatilitaet erzeugen.",
+      "time_window": "0 Tage",
+      "summary": "Technisches Markt-/Liquiditaetsereignis (US PCE-Daten) in 0 Tagen. Kann kurzfristig Volatilitaet erzeugen.",
       "what_it_does_not_mean": "Kein Crash-Signal, kein Verkaufssignal, keine Ampelaenderung.",
       "investment_note": "Bestehende Positionen unveraendert. Neues Kapital ggf. gestaffelt einsetzen.",
       "sources": [],
@@ -36,8 +36,8 @@
         "market_confirmation": 2.5,
         "cash_deployment": 4
       },
-      "created_at": "2026-12-13T05:51:12.934Z",
-      "expires_at": "2026-12-20T05:51:12.934Z"
+      "created_at": "2026-12-13T21:03:12.338Z",
+      "expires_at": "2026-12-20T21:03:12.338Z"
     },
     {
       "id": "e9ad758c166507ae",
@@ -50,8 +50,8 @@
         "Aktien",
         "USD/FX"
       ],
-      "time_window": "4 Tage",
-      "summary": "Technisches Markt-/Liquiditaetsereignis (EZB Zinsentscheid) in 4 Tagen. Kann kurzfristig Volatilitaet erzeugen.",
+      "time_window": "3 Tage",
+      "summary": "Technisches Markt-/Liquiditaetsereignis (EZB Zinsentscheid) in 3 Tagen. Kann kurzfristig Volatilitaet erzeugen.",
       "what_it_does_not_mean": "Kein Crash-Signal, kein Verkaufssignal, keine Ampelaenderung.",
       "investment_note": "Bestehende Positionen unveraendert. Neues Kapital ggf. gestaffelt einsetzen.",
       "sources": [],
@@ -65,8 +65,8 @@
         "market_confirmation": 2.5,
         "cash_deployment": 4
       },
-      "created_at": "2026-12-13T05:51:12.934Z",
-      "expires_at": "2026-12-20T05:51:12.934Z"
+      "created_at": "2026-12-13T21:03:12.338Z",
+      "expires_at": "2026-12-20T21:03:12.338Z"
     },
     {
       "id": "c0b03bd4ddcc4604",
@@ -77,8 +77,8 @@
       "assets": [
         "Aktien"
       ],
-      "time_window": "8 Tage",
-      "summary": "Technisches Markt-/Liquiditaetsereignis (MSCI Quarterly Rebalancing) in 8 Tagen. Kann kurzfristig Volatilitaet erzeugen.",
+      "time_window": "7 Tage",
+      "summary": "Technisches Markt-/Liquiditaetsereignis (MSCI Quarterly Rebalancing) in 7 Tagen. Kann kurzfristig Volatilitaet erzeugen.",
       "what_it_does_not_mean": "Kein Crash-Signal, kein Verkaufssignal, keine Ampelaenderung.",
       "investment_note": "Bestehende Positionen unveraendert. Neues Kapital ggf. gestaffelt einsetzen.",
       "sources": [],
@@ -92,8 +92,8 @@
         "market_confirmation": 2.5,
         "cash_deployment": 4
       },
-      "created_at": "2026-12-13T05:51:12.934Z",
-      "expires_at": "2026-12-20T05:51:12.934Z"
+      "created_at": "2026-12-13T21:03:12.338Z",
+      "expires_at": "2026-12-20T21:03:12.338Z"
     },
     {
       "id": "56e2165c27e277de",
@@ -104,8 +104,8 @@
       "assets": [
         "Aktien"
       ],
-      "time_window": "5 Tage",
-      "summary": "Technisches Markt-/Liquiditaetsereignis (Triple Witching (gr. Optionsverfall)) in 5 Tagen. Kann kurzfristig Volatilitaet erzeugen.",
+      "time_window": "4 Tage",
+      "summary": "Technisches Markt-/Liquiditaetsereignis (Triple Witching (gr. Optionsverfall)) in 4 Tagen. Kann kurzfristig Volatilitaet erzeugen.",
       "what_it_does_not_mean": "Kein Crash-Signal, kein Verkaufssignal, keine Ampelaenderung.",
       "investment_note": "Bestehende Positionen unveraendert. Neues Kapital ggf. gestaffelt einsetzen.",
       "sources": [],
@@ -119,8 +119,8 @@
         "market_confirmation": 2.5,
         "cash_deployment": 4
       },
-      "created_at": "2026-12-13T05:51:12.934Z",
-      "expires_at": "2026-12-20T05:51:12.934Z"
+      "created_at": "2026-12-13T21:03:12.338Z",
+      "expires_at": "2026-12-20T21:03:12.338Z"
     },
     {
       "id": "bc192ddd9f6618f1",
@@ -133,8 +133,8 @@
         "Aktien",
         "USD/FX"
       ],
-      "time_window": "8 Tage",
-      "summary": "Technisches Markt-/Liquiditaetsereignis (US PCE-Daten) in 8 Tagen. Kann kurzfristig Volatilitaet erzeugen.",
+      "time_window": "7 Tage",
+      "summary": "Technisches Markt-/Liquiditaetsereignis (US PCE-Daten) in 7 Tagen. Kann kurzfristig Volatilitaet erzeugen.",
       "what_it_does_not_mean": "Kein Crash-Signal, kein Verkaufssignal, keine Ampelaenderung.",
       "investment_note": "Bestehende Positionen unveraendert. Neues Kapital ggf. gestaffelt einsetzen.",
       "sources": [],
@@ -148,8 +148,37 @@
         "market_confirmation": 2.5,
         "cash_deployment": 4
       },
-      "created_at": "2026-12-13T05:51:12.934Z",
-      "expires_at": "2026-12-20T05:51:12.934Z"
+      "created_at": "2026-12-13T21:03:12.338Z",
+      "expires_at": "2026-12-20T21:03:12.338Z"
+    },
+    {
+      "id": "ef3e9f4f88578a84",
+      "level": 2,
+      "type": "watch",
+      "label": "Watch",
+      "title": "US PCE-Daten",
+      "assets": [
+        "Zinsen",
+        "Aktien",
+        "USD/FX"
+      ],
+      "time_window": "14 Tage",
+      "summary": "Technisches Markt-/Liquiditaetsereignis (US PCE-Daten) in 14 Tagen. Kann kurzfristig Volatilitaet erzeugen.",
+      "what_it_does_not_mean": "Kein Crash-Signal, kein Verkaufssignal, keine Ampelaenderung.",
+      "investment_note": "Bestehende Positionen unveraendert. Neues Kapital ggf. gestaffelt einsetzen.",
+      "sources": [],
+      "score": 15.5,
+      "score_detail": {
+        "asset_relevance": 3,
+        "institutional_flows": 2,
+        "magnitude": 0,
+        "time_window": 1,
+        "source_quality": 3,
+        "market_confirmation": 2.5,
+        "cash_deployment": 4
+      },
+      "created_at": "2026-12-13T21:03:12.338Z",
+      "expires_at": "2026-12-20T21:03:12.338Z"
     },
     {
       "id": "8cdb8ed43e7cf32e",
@@ -180,8 +209,8 @@
         "market_confirmation": 2.5,
         "cash_deployment": 2
       },
-      "created_at": "2026-12-13T05:51:12.934Z",
-      "expires_at": "2026-12-20T05:51:12.934Z"
+      "created_at": "2026-12-13T21:03:12.338Z",
+      "expires_at": "2026-12-20T21:03:12.338Z"
     },
     {
       "id": "e4b48b1fab3c6044",
@@ -212,44 +241,12 @@
         "market_confirmation": 2.5,
         "cash_deployment": 2
       },
-      "created_at": "2026-12-13T05:51:12.934Z",
-      "expires_at": "2026-12-20T05:51:12.934Z"
-    },
-    {
-      "id": "cb5fe00d22d10223",
-      "level": 1,
-      "type": "context",
-      "label": "Kontext",
-      "title": "Philip R. Lane: The euro yield curve: 2026 versus 2019",
-      "assets": [
-        "Zinsen"
-      ],
-      "time_window": "1-5 Handelstage",
-      "summary": "Relevante Meldung zu Zinsen.",
-      "what_it_does_not_mean": "Kein Crash-Signal, kein Verkaufssignal, keine Ampelaenderung.",
-      "investment_note": "Bestehende Positionen unveraendert. Neues Kapital ggf. gestaffelt einsetzen.",
-      "sources": [
-        {
-          "name": "ecb.europa.eu",
-          "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html"
-        }
-      ],
-      "score": 12,
-      "score_detail": {
-        "asset_relevance": 1,
-        "institutional_flows": 0,
-        "magnitude": 0,
-        "time_window": 3,
-        "source_quality": 3,
-        "market_confirmation": 2.5,
-        "cash_deployment": 2
-      },
-      "created_at": "2026-12-13T05:51:12.934Z",
-      "expires_at": "2026-12-20T05:51:12.934Z"
+      "created_at": "2026-12-13T21:03:12.338Z",
+      "expires_at": "2026-12-20T21:03:12.338Z"
     }
   ],
   "noise_filtered": 13,
   "notifications": {
-    "telegram_sent": 0
+    "telegram_sent": 1
   }
 }
