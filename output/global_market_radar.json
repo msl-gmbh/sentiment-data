@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-14T13:03:30.084Z",
+  "generated_at": "2026-12-15T11:52:50.455Z",
   "highest_level": 3,
   "cash_deployment": "gestaffelt",
   "existing_positions": "keine_aenderung",
-  "market_confirmation": 2.5,
+  "market_confirmation": 0.5,
   "hard_data": {
-    "vix": 26.23,
-    "vix3m": 25.83,
-    "hyoas": 3.76
+    "vix": 23.25,
+    "vix3m": 24.22,
+    "hyoas": 3.8
   },
   "alerts": [
     {
@@ -26,18 +26,18 @@
       "what_it_does_not_mean": "Kein Crash-Signal, kein Verkaufssignal, keine Ampelaenderung.",
       "investment_note": "Bestehende Positionen unveraendert. Neues Kapital ggf. gestaffelt einsetzen.",
       "sources": [],
-      "score": 17.5,
+      "score": 15.5,
       "score_detail": {
         "asset_relevance": 3,
         "institutional_flows": 2,
         "magnitude": 0,
         "time_window": 3,
         "source_quality": 3,
-        "market_confirmation": 2.5,
+        "market_confirmation": 0.5,
         "cash_deployment": 4
       },
-      "created_at": "2026-12-14T13:03:30.084Z",
-      "expires_at": "2026-12-21T13:03:30.084Z"
+      "created_at": "2026-12-15T11:52:50.455Z",
+      "expires_at": "2026-12-22T11:52:50.455Z"
     },
     {
       "id": "c0b03bd4ddcc4604",
@@ -53,18 +53,18 @@
       "what_it_does_not_mean": "Kein Crash-Signal, kein Verkaufssignal, keine Ampelaenderung.",
       "investment_note": "Bestehende Positionen unveraendert. Neues Kapital ggf. gestaffelt einsetzen.",
       "sources": [],
-      "score": 16.5,
+      "score": 14.5,
       "score_detail": {
         "asset_relevance": 2,
         "institutional_flows": 4,
         "magnitude": 0,
         "time_window": 1,
         "source_quality": 3,
-        "market_confirmation": 2.5,
+        "market_confirmation": 0.5,
         "cash_deployment": 4
       },
-      "created_at": "2026-12-14T13:03:30.084Z",
-      "expires_at": "2026-12-21T13:03:30.084Z"
+      "created_at": "2026-12-15T11:52:50.455Z",
+      "expires_at": "2026-12-22T11:52:50.455Z"
     },
     {
       "id": "56e2165c27e277de",
@@ -80,18 +80,18 @@
       "what_it_does_not_mean": "Kein Crash-Signal, kein Verkaufssignal, keine Ampelaenderung.",
       "investment_note": "Bestehende Positionen unveraendert. Neues Kapital ggf. gestaffelt einsetzen.",
       "sources": [],
-      "score": 15.5,
+      "score": 13.5,
       "score_detail": {
         "asset_relevance": 1,
         "institutional_flows": 3,
         "magnitude": 0,
         "time_window": 2,
         "source_quality": 3,
-        "market_confirmation": 2.5,
+        "market_confirmation": 0.5,
         "cash_deployment": 4
       },
-      "created_at": "2026-12-14T13:03:30.084Z",
-      "expires_at": "2026-12-21T13:03:30.084Z"
+      "created_at": "2026-12-15T11:52:50.455Z",
+      "expires_at": "2026-12-22T11:52:50.455Z"
     },
     {
       "id": "bc192ddd9f6618f1",
@@ -109,18 +109,18 @@
       "what_it_does_not_mean": "Kein Crash-Signal, kein Verkaufssignal, keine Ampelaenderung.",
       "investment_note": "Bestehende Positionen unveraendert. Neues Kapital ggf. gestaffelt einsetzen.",
       "sources": [],
-      "score": 15.5,
+      "score": 13.5,
       "score_detail": {
         "asset_relevance": 3,
         "institutional_flows": 2,
         "magnitude": 0,
         "time_window": 1,
         "source_quality": 3,
-        "market_confirmation": 2.5,
+        "market_confirmation": 0.5,
         "cash_deployment": 4
       },
-      "created_at": "2026-12-14T13:03:30.084Z",
-      "expires_at": "2026-12-21T13:03:30.084Z"
+      "created_at": "2026-12-15T11:52:50.455Z",
+      "expires_at": "2026-12-22T11:52:50.455Z"
     },
     {
       "id": "ef3e9f4f88578a84",
@@ -138,18 +138,82 @@
       "what_it_does_not_mean": "Kein Crash-Signal, kein Verkaufssignal, keine Ampelaenderung.",
       "investment_note": "Bestehende Positionen unveraendert. Neues Kapital ggf. gestaffelt einsetzen.",
       "sources": [],
-      "score": 15.5,
+      "score": 13.5,
       "score_detail": {
         "asset_relevance": 3,
         "institutional_flows": 2,
         "magnitude": 0,
         "time_window": 1,
         "source_quality": 3,
-        "market_confirmation": 2.5,
+        "market_confirmation": 0.5,
         "cash_deployment": 4
       },
-      "created_at": "2026-12-14T13:03:30.084Z",
-      "expires_at": "2026-12-21T13:03:30.084Z"
+      "created_at": "2026-12-15T11:52:50.455Z",
+      "expires_at": "2026-12-22T11:52:50.455Z"
+    },
+    {
+      "id": "391386488270150d",
+      "level": 1,
+      "type": "context",
+      "label": "Kontext",
+      "title": "ECB selects design for new euro banknotes",
+      "assets": [
+        "Zinsen"
+      ],
+      "time_window": "1-5 Handelstage",
+      "summary": "Relevante Meldung zu Zinsen.",
+      "what_it_does_not_mean": "Kein Crash-Signal, kein Verkaufssignal, keine Ampelaenderung.",
+      "investment_note": "Bestehende Positionen unveraendert. Neues Kapital ggf. gestaffelt einsetzen.",
+      "sources": [
+        {
+          "name": "ecb.europa.eu",
+          "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html"
+        }
+      ],
+      "score": 10,
+      "score_detail": {
+        "asset_relevance": 1,
+        "institutional_flows": 0,
+        "magnitude": 0,
+        "time_window": 3,
+        "source_quality": 3,
+        "market_confirmation": 0.5,
+        "cash_deployment": 2
+      },
+      "created_at": "2026-12-15T11:52:50.455Z",
+      "expires_at": "2026-12-22T11:52:50.455Z"
+    },
+    {
+      "id": "92273d06fe1ba9a8",
+      "level": 1,
+      "type": "context",
+      "label": "Kontext",
+      "title": "ECB adopts opinions on appointment of its future President and two Executive Board members",
+      "assets": [
+        "Zinsen"
+      ],
+      "time_window": "1-5 Handelstage",
+      "summary": "Relevante Meldung zu Zinsen.",
+      "what_it_does_not_mean": "Kein Crash-Signal, kein Verkaufssignal, keine Ampelaenderung.",
+      "investment_note": "Bestehende Positionen unveraendert. Neues Kapital ggf. gestaffelt einsetzen.",
+      "sources": [
+        {
+          "name": "ecb.europa.eu",
+          "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html"
+        }
+      ],
+      "score": 10,
+      "score_detail": {
+        "asset_relevance": 1,
+        "institutional_flows": 0,
+        "magnitude": 0,
+        "time_window": 3,
+        "source_quality": 3,
+        "market_confirmation": 0.5,
+        "cash_deployment": 2
+      },
+      "created_at": "2026-12-15T11:52:50.455Z",
+      "expires_at": "2026-12-22T11:52:50.455Z"
     },
     {
       "id": "8cdb8ed43e7cf32e",
@@ -170,85 +234,21 @@
           "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html"
         }
       ],
-      "score": 12,
+      "score": 10,
       "score_detail": {
         "asset_relevance": 1,
         "institutional_flows": 0,
         "magnitude": 0,
         "time_window": 3,
         "source_quality": 3,
-        "market_confirmation": 2.5,
+        "market_confirmation": 0.5,
         "cash_deployment": 2
       },
-      "created_at": "2026-12-14T13:03:30.084Z",
-      "expires_at": "2026-12-21T13:03:30.084Z"
-    },
-    {
-      "id": "e4b48b1fab3c6044",
-      "level": 1,
-      "type": "context",
-      "label": "Kontext",
-      "title": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
-      "assets": [
-        "Zinsen"
-      ],
-      "time_window": "1-5 Handelstage",
-      "summary": "Relevante Meldung zu Zinsen.",
-      "what_it_does_not_mean": "Kein Crash-Signal, kein Verkaufssignal, keine Ampelaenderung.",
-      "investment_note": "Bestehende Positionen unveraendert. Neues Kapital ggf. gestaffelt einsetzen.",
-      "sources": [
-        {
-          "name": "ecb.europa.eu",
-          "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html"
-        }
-      ],
-      "score": 12,
-      "score_detail": {
-        "asset_relevance": 1,
-        "institutional_flows": 0,
-        "magnitude": 0,
-        "time_window": 3,
-        "source_quality": 3,
-        "market_confirmation": 2.5,
-        "cash_deployment": 2
-      },
-      "created_at": "2026-12-14T13:03:30.084Z",
-      "expires_at": "2026-12-21T13:03:30.084Z"
-    },
-    {
-      "id": "cb5fe00d22d10223",
-      "level": 1,
-      "type": "context",
-      "label": "Kontext",
-      "title": "Philip R. Lane: The euro yield curve: 2026 versus 2019",
-      "assets": [
-        "Zinsen"
-      ],
-      "time_window": "1-5 Handelstage",
-      "summary": "Relevante Meldung zu Zinsen.",
-      "what_it_does_not_mean": "Kein Crash-Signal, kein Verkaufssignal, keine Ampelaenderung.",
-      "investment_note": "Bestehende Positionen unveraendert. Neues Kapital ggf. gestaffelt einsetzen.",
-      "sources": [
-        {
-          "name": "ecb.europa.eu",
-          "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html"
-        }
-      ],
-      "score": 12,
-      "score_detail": {
-        "asset_relevance": 1,
-        "institutional_flows": 0,
-        "magnitude": 0,
-        "time_window": 3,
-        "source_quality": 3,
-        "market_confirmation": 2.5,
-        "cash_deployment": 2
-      },
-      "created_at": "2026-12-14T13:03:30.084Z",
-      "expires_at": "2026-12-21T13:03:30.084Z"
+      "created_at": "2026-12-15T11:52:50.455Z",
+      "expires_at": "2026-12-22T11:52:50.455Z"
     }
   ],
-  "noise_filtered": 13,
+  "noise_filtered": 12,
   "notifications": {
     "telegram_sent": 0
   }
