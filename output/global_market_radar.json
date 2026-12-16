@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-16T05:41:03.449Z",
+  "generated_at": "2026-12-16T16:50:29.084Z",
   "highest_level": 3,
   "cash_deployment": "gestaffelt",
   "existing_positions": "keine_aenderung",
-  "market_confirmation": 0.5,
+  "market_confirmation": 1,
   "hard_data": {
-    "vix": 24.61,
-    "vix3m": 25.06,
-    "hyoas": 3.85
+    "vix": 25.4,
+    "vix3m": 25.83,
+    "hyoas": 3.91
   },
   "alerts": [
     {
@@ -21,23 +21,23 @@
         "Aktien",
         "USD/FX"
       ],
-      "time_window": "1 Tage",
-      "summary": "Technisches Markt-/Liquiditaetsereignis (EZB Zinsentscheid) in 1 Tagen. Kann kurzfristig Volatilitaet erzeugen.",
+      "time_window": "0 Tage",
+      "summary": "Technisches Markt-/Liquiditaetsereignis (EZB Zinsentscheid) in 0 Tagen. Kann kurzfristig Volatilitaet erzeugen.",
       "what_it_does_not_mean": "Kein Crash-Signal, kein Verkaufssignal, keine Ampelaenderung.",
       "investment_note": "Bestehende Positionen unveraendert. Neues Kapital ggf. gestaffelt einsetzen.",
       "sources": [],
-      "score": 15.5,
+      "score": 16,
       "score_detail": {
         "asset_relevance": 3,
         "institutional_flows": 2,
         "magnitude": 0,
         "time_window": 3,
         "source_quality": 3,
-        "market_confirmation": 0.5,
+        "market_confirmation": 1,
         "cash_deployment": 4
       },
-      "created_at": "2026-12-16T05:41:03.449Z",
-      "expires_at": "2026-12-23T05:41:03.449Z"
+      "created_at": "2026-12-16T16:50:29.084Z",
+      "expires_at": "2026-12-23T16:50:29.084Z"
     },
     {
       "id": "c0b03bd4ddcc4604",
@@ -48,23 +48,23 @@
       "assets": [
         "Aktien"
       ],
-      "time_window": "5 Tage",
-      "summary": "Technisches Markt-/Liquiditaetsereignis (MSCI Quarterly Rebalancing) in 5 Tagen. Kann kurzfristig Volatilitaet erzeugen.",
+      "time_window": "4 Tage",
+      "summary": "Technisches Markt-/Liquiditaetsereignis (MSCI Quarterly Rebalancing) in 4 Tagen. Kann kurzfristig Volatilitaet erzeugen.",
       "what_it_does_not_mean": "Kein Crash-Signal, kein Verkaufssignal, keine Ampelaenderung.",
       "investment_note": "Bestehende Positionen unveraendert. Neues Kapital ggf. gestaffelt einsetzen.",
       "sources": [],
-      "score": 15.5,
+      "score": 16,
       "score_detail": {
         "asset_relevance": 2,
         "institutional_flows": 4,
         "magnitude": 0,
         "time_window": 2,
         "source_quality": 3,
-        "market_confirmation": 0.5,
+        "market_confirmation": 1,
         "cash_deployment": 4
       },
-      "created_at": "2026-12-16T05:41:03.449Z",
-      "expires_at": "2026-12-23T05:41:03.449Z"
+      "created_at": "2026-12-16T16:50:29.084Z",
+      "expires_at": "2026-12-23T16:50:29.084Z"
     },
     {
       "id": "56e2165c27e277de",
@@ -75,23 +75,23 @@
       "assets": [
         "Aktien"
       ],
-      "time_window": "2 Tage",
-      "summary": "Technisches Markt-/Liquiditaetsereignis (Triple Witching (gr. Optionsverfall)) in 2 Tagen. Kann kurzfristig Volatilitaet erzeugen.",
+      "time_window": "1 Tage",
+      "summary": "Technisches Markt-/Liquiditaetsereignis (Triple Witching (gr. Optionsverfall)) in 1 Tagen. Kann kurzfristig Volatilitaet erzeugen.",
       "what_it_does_not_mean": "Kein Crash-Signal, kein Verkaufssignal, keine Ampelaenderung.",
       "investment_note": "Bestehende Positionen unveraendert. Neues Kapital ggf. gestaffelt einsetzen.",
       "sources": [],
-      "score": 14.5,
+      "score": 15,
       "score_detail": {
         "asset_relevance": 1,
         "institutional_flows": 3,
         "magnitude": 0,
         "time_window": 3,
         "source_quality": 3,
-        "market_confirmation": 0.5,
+        "market_confirmation": 1,
         "cash_deployment": 4
       },
-      "created_at": "2026-12-16T05:41:03.449Z",
-      "expires_at": "2026-12-23T05:41:03.449Z"
+      "created_at": "2026-12-16T16:50:29.084Z",
+      "expires_at": "2026-12-23T16:50:29.084Z"
     },
     {
       "id": "bc192ddd9f6618f1",
@@ -104,23 +104,50 @@
         "Aktien",
         "USD/FX"
       ],
-      "time_window": "5 Tage",
-      "summary": "Technisches Markt-/Liquiditaetsereignis (US PCE-Daten) in 5 Tagen. Kann kurzfristig Volatilitaet erzeugen.",
+      "time_window": "4 Tage",
+      "summary": "Technisches Markt-/Liquiditaetsereignis (US PCE-Daten) in 4 Tagen. Kann kurzfristig Volatilitaet erzeugen.",
       "what_it_does_not_mean": "Kein Crash-Signal, kein Verkaufssignal, keine Ampelaenderung.",
       "investment_note": "Bestehende Positionen unveraendert. Neues Kapital ggf. gestaffelt einsetzen.",
       "sources": [],
-      "score": 14.5,
+      "score": 15,
       "score_detail": {
         "asset_relevance": 3,
         "institutional_flows": 2,
         "magnitude": 0,
         "time_window": 2,
         "source_quality": 3,
-        "market_confirmation": 0.5,
+        "market_confirmation": 1,
         "cash_deployment": 4
       },
-      "created_at": "2026-12-16T05:41:03.449Z",
-      "expires_at": "2026-12-23T05:41:03.449Z"
+      "created_at": "2026-12-16T16:50:29.084Z",
+      "expires_at": "2026-12-23T16:50:29.084Z"
+    },
+    {
+      "id": "2ec985b34a217608",
+      "level": 3,
+      "type": "cash_deployment_watch",
+      "label": "Cash-Deployment-Watch",
+      "title": "Quartalsende",
+      "assets": [
+        "Aktien"
+      ],
+      "time_window": "14 Tage",
+      "summary": "Technisches Markt-/Liquiditaetsereignis (Quartalsende) in 14 Tagen. Kann kurzfristig Volatilitaet erzeugen.",
+      "what_it_does_not_mean": "Kein Crash-Signal, kein Verkaufssignal, keine Ampelaenderung.",
+      "investment_note": "Bestehende Positionen unveraendert. Neues Kapital ggf. gestaffelt einsetzen.",
+      "sources": [],
+      "score": 15,
+      "score_detail": {
+        "asset_relevance": 2,
+        "institutional_flows": 4,
+        "magnitude": 0,
+        "time_window": 1,
+        "source_quality": 3,
+        "market_confirmation": 1,
+        "cash_deployment": 4
+      },
+      "created_at": "2026-12-16T16:50:29.084Z",
+      "expires_at": "2026-12-23T16:50:29.084Z"
     },
     {
       "id": "ef3e9f4f88578a84",
@@ -133,23 +160,50 @@
         "Aktien",
         "USD/FX"
       ],
-      "time_window": "12 Tage",
-      "summary": "Technisches Markt-/Liquiditaetsereignis (US PCE-Daten) in 12 Tagen. Kann kurzfristig Volatilitaet erzeugen.",
+      "time_window": "11 Tage",
+      "summary": "Technisches Markt-/Liquiditaetsereignis (US PCE-Daten) in 11 Tagen. Kann kurzfristig Volatilitaet erzeugen.",
       "what_it_does_not_mean": "Kein Crash-Signal, kein Verkaufssignal, keine Ampelaenderung.",
       "investment_note": "Bestehende Positionen unveraendert. Neues Kapital ggf. gestaffelt einsetzen.",
       "sources": [],
-      "score": 13.5,
+      "score": 14,
       "score_detail": {
         "asset_relevance": 3,
         "institutional_flows": 2,
         "magnitude": 0,
         "time_window": 1,
         "source_quality": 3,
-        "market_confirmation": 0.5,
+        "market_confirmation": 1,
         "cash_deployment": 4
       },
-      "created_at": "2026-12-16T05:41:03.449Z",
-      "expires_at": "2026-12-23T05:41:03.449Z"
+      "created_at": "2026-12-16T16:50:29.084Z",
+      "expires_at": "2026-12-23T16:50:29.084Z"
+    },
+    {
+      "id": "4d3e3ad668431ee8",
+      "level": 1,
+      "type": "context",
+      "label": "Kontext",
+      "title": "Monatsende",
+      "assets": [
+        "Aktien"
+      ],
+      "time_window": "14 Tage",
+      "summary": "Technisches Markt-/Liquiditaetsereignis (Monatsende) in 14 Tagen. Kann kurzfristig Volatilitaet erzeugen.",
+      "what_it_does_not_mean": "Kein Crash-Signal, kein Verkaufssignal, keine Ampelaenderung.",
+      "investment_note": "Bestehende Positionen unveraendert. Neues Kapital ggf. gestaffelt einsetzen.",
+      "sources": [],
+      "score": 12,
+      "score_detail": {
+        "asset_relevance": 1,
+        "institutional_flows": 2,
+        "magnitude": 0,
+        "time_window": 1,
+        "source_quality": 3,
+        "market_confirmation": 1,
+        "cash_deployment": 4
+      },
+      "created_at": "2026-12-16T16:50:29.084Z",
+      "expires_at": "2026-12-23T16:50:29.084Z"
     },
     {
       "id": "391386488270150d",
@@ -177,79 +231,15 @@
         "magnitude": 0,
         "time_window": 3,
         "source_quality": 3,
-        "market_confirmation": 0.5,
+        "market_confirmation": 1,
         "cash_deployment": 2
       },
-      "created_at": "2026-12-16T05:41:03.449Z",
-      "expires_at": "2026-12-23T05:41:03.449Z"
-    },
-    {
-      "id": "92273d06fe1ba9a8",
-      "level": 1,
-      "type": "context",
-      "label": "Kontext",
-      "title": "ECB adopts opinions on appointment of its future President and two Executive Board members",
-      "assets": [
-        "Zinsen"
-      ],
-      "time_window": "1-5 Handelstage",
-      "summary": "Relevante Meldung zu Zinsen.",
-      "what_it_does_not_mean": "Kein Crash-Signal, kein Verkaufssignal, keine Ampelaenderung.",
-      "investment_note": "Bestehende Positionen unveraendert. Neues Kapital ggf. gestaffelt einsetzen.",
-      "sources": [
-        {
-          "name": "ecb.europa.eu",
-          "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html"
-        }
-      ],
-      "score": 10,
-      "score_detail": {
-        "asset_relevance": 1,
-        "institutional_flows": 0,
-        "magnitude": 0,
-        "time_window": 3,
-        "source_quality": 3,
-        "market_confirmation": 0.5,
-        "cash_deployment": 2
-      },
-      "created_at": "2026-12-16T05:41:03.449Z",
-      "expires_at": "2026-12-23T05:41:03.449Z"
-    },
-    {
-      "id": "8cdb8ed43e7cf32e",
-      "level": 1,
-      "type": "context",
-      "label": "Kontext",
-      "title": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
-      "assets": [
-        "Krypto"
-      ],
-      "time_window": "1-5 Handelstage",
-      "summary": "Relevante Meldung zu Krypto.",
-      "what_it_does_not_mean": "Kein Crash-Signal, kein Verkaufssignal, keine Ampelaenderung.",
-      "investment_note": "Bestehende Positionen unveraendert. Neues Kapital ggf. gestaffelt einsetzen.",
-      "sources": [
-        {
-          "name": "ecb.europa.eu",
-          "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html"
-        }
-      ],
-      "score": 10,
-      "score_detail": {
-        "asset_relevance": 1,
-        "institutional_flows": 0,
-        "magnitude": 0,
-        "time_window": 3,
-        "source_quality": 3,
-        "market_confirmation": 0.5,
-        "cash_deployment": 2
-      },
-      "created_at": "2026-12-16T05:41:03.449Z",
-      "expires_at": "2026-12-23T05:41:03.449Z"
+      "created_at": "2026-12-16T16:50:29.084Z",
+      "expires_at": "2026-12-23T16:50:29.084Z"
     }
   ],
   "noise_filtered": 12,
   "notifications": {
-    "telegram_sent": 0
+    "telegram_sent": 1
   }
 }
