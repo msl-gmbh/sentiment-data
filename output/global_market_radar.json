@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T23:50:34.824Z",
+  "generated_at": "2026-12-17T05:02:58.009Z",
   "highest_level": 3,
   "cash_deployment": "gestaffelt",
   "existing_positions": "keine_aenderung",
@@ -36,8 +36,8 @@
         "market_confirmation": 1,
         "cash_deployment": 4
       },
-      "created_at": "2026-12-16T23:50:34.824Z",
-      "expires_at": "2026-12-23T23:50:34.824Z"
+      "created_at": "2026-12-17T05:02:58.009Z",
+      "expires_at": "2026-12-24T05:02:58.009Z"
     },
     {
       "id": "c0b03bd4ddcc4604",
@@ -63,8 +63,8 @@
         "market_confirmation": 1,
         "cash_deployment": 4
       },
-      "created_at": "2026-12-16T23:50:34.824Z",
-      "expires_at": "2026-12-23T23:50:34.824Z"
+      "created_at": "2026-12-17T05:02:58.009Z",
+      "expires_at": "2026-12-24T05:02:58.009Z"
     },
     {
       "id": "56e2165c27e277de",
@@ -90,8 +90,8 @@
         "market_confirmation": 1,
         "cash_deployment": 4
       },
-      "created_at": "2026-12-16T23:50:34.824Z",
-      "expires_at": "2026-12-23T23:50:34.824Z"
+      "created_at": "2026-12-17T05:02:58.009Z",
+      "expires_at": "2026-12-24T05:02:58.009Z"
     },
     {
       "id": "bc192ddd9f6618f1",
@@ -119,8 +119,8 @@
         "market_confirmation": 1,
         "cash_deployment": 4
       },
-      "created_at": "2026-12-16T23:50:34.824Z",
-      "expires_at": "2026-12-23T23:50:34.824Z"
+      "created_at": "2026-12-17T05:02:58.009Z",
+      "expires_at": "2026-12-24T05:02:58.009Z"
     },
     {
       "id": "2ec985b34a217608",
@@ -146,8 +146,8 @@
         "market_confirmation": 1,
         "cash_deployment": 4
       },
-      "created_at": "2026-12-16T23:50:34.824Z",
-      "expires_at": "2026-12-23T23:50:34.824Z"
+      "created_at": "2026-12-17T05:02:58.009Z",
+      "expires_at": "2026-12-24T05:02:58.009Z"
     },
     {
       "id": "ef3e9f4f88578a84",
@@ -175,8 +175,8 @@
         "market_confirmation": 1,
         "cash_deployment": 4
       },
-      "created_at": "2026-12-16T23:50:34.824Z",
-      "expires_at": "2026-12-23T23:50:34.824Z"
+      "created_at": "2026-12-17T05:02:58.009Z",
+      "expires_at": "2026-12-24T05:02:58.009Z"
     },
     {
       "id": "4d3e3ad668431ee8",
@@ -202,8 +202,8 @@
         "market_confirmation": 1,
         "cash_deployment": 4
       },
-      "created_at": "2026-12-16T23:50:34.824Z",
-      "expires_at": "2026-12-23T23:50:34.824Z"
+      "created_at": "2026-12-17T05:02:58.009Z",
+      "expires_at": "2026-12-24T05:02:58.009Z"
     },
     {
       "id": "391386488270150d",
@@ -234,8 +234,8 @@
         "market_confirmation": 1,
         "cash_deployment": 2
       },
-      "created_at": "2026-12-16T23:50:34.824Z",
-      "expires_at": "2026-12-23T23:50:34.824Z"
+      "created_at": "2026-12-17T05:02:58.009Z",
+      "expires_at": "2026-12-24T05:02:58.009Z"
     }
   ],
   "noise_filtered": 12,
