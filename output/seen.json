@@ -1,9 +1,4 @@
 {
-  "e609aeecb3f2e7af": {
-    "max_level": 3,
-    "notified_level": 3,
-    "expires_at": "2026-12-18T05:30:01.677Z"
-  },
   "1d29c2edd72ad3cc": {
     "max_level": 1,
     "notified_level": -1,
@@ -22,7 +17,7 @@
   "0e705a8fdc0c5db2": {
     "max_level": 1,
     "notified_level": -1,
-    "expires_at": "2026-12-25T00:16:55.717Z"
+    "expires_at": "2026-12-25T09:15:19.664Z"
   },
   "56e2165c27e277de": {
     "max_level": 3,
@@ -32,27 +27,27 @@
   "c0b03bd4ddcc4604": {
     "max_level": 3,
     "notified_level": 3,
-    "expires_at": "2026-12-25T00:16:55.717Z"
+    "expires_at": "2026-12-25T09:15:19.664Z"
   },
   "bc192ddd9f6618f1": {
     "max_level": 2,
     "notified_level": 2,
-    "expires_at": "2026-12-25T00:16:55.717Z"
+    "expires_at": "2026-12-25T09:15:19.664Z"
   },
   "e4b48b1fab3c6044": {
     "max_level": 1,
     "notified_level": -1,
-    "expires_at": "2026-12-25T00:16:55.717Z"
+    "expires_at": "2026-12-25T09:15:19.664Z"
   },
   "cb5fe00d22d10223": {
     "max_level": 1,
     "notified_level": -1,
-    "expires_at": "2026-12-25T00:16:55.717Z"
+    "expires_at": "2026-12-25T09:15:19.664Z"
   },
   "8cdb8ed43e7cf32e": {
     "max_level": 1,
     "notified_level": -1,
-    "expires_at": "2026-12-25T00:16:55.717Z"
+    "expires_at": "2026-12-25T09:15:19.664Z"
   },
   "9e72c78687d4eddb": {
     "max_level": 1,
@@ -142,27 +137,27 @@
   "ef3e9f4f88578a84": {
     "max_level": 2,
     "notified_level": 2,
-    "expires_at": "2026-12-25T00:16:55.717Z"
+    "expires_at": "2026-12-25T09:15:19.664Z"
   },
   "391386488270150d": {
     "max_level": 1,
     "notified_level": -1,
-    "expires_at": "2026-12-25T00:16:55.717Z"
+    "expires_at": "2026-12-25T09:15:19.664Z"
   },
   "92273d06fe1ba9a8": {
     "max_level": 1,
     "notified_level": -1,
-    "expires_at": "2026-12-25T00:16:55.717Z"
+    "expires_at": "2026-12-25T09:15:19.664Z"
   },
   "2ec985b34a217608": {
     "max_level": 3,
     "notified_level": 3,
-    "expires_at": "2026-12-25T00:16:55.717Z"
+    "expires_at": "2026-12-25T09:15:19.664Z"
   },
   "4d3e3ad668431ee8": {
     "max_level": 1,
     "notified_level": -1,
-    "expires_at": "2026-12-25T00:16:55.717Z"
+    "expires_at": "2026-12-25T09:15:19.664Z"
   },
   "50818ad1e47874af": {
     "max_level": 1,
@@ -178,5 +173,10 @@
     "max_level": 1,
     "notified_level": -1,
     "expires_at": "2026-12-25T00:16:55.717Z"
+  },
+  "c585132cdfebd6f6": {
+    "max_level": 1,
+    "notified_level": -1,
+    "expires_at": "2026-12-25T09:15:19.664Z"
   }
 }
