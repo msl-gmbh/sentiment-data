@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-21T14:33:53.336Z",
+  "generated_at": "2026-12-21T22:25:19.151Z",
   "highest_level": 3,
   "cash_deployment": "normal",
   "existing_positions": "keine_aenderung",
-  "market_confirmation": 0.5,
+  "market_confirmation": 0,
   "hard_data": {
-    "vix": 20.38,
-    "vix3m": 22.01,
-    "hyoas": 3.71
+    "vix": 17.39,
+    "vix3m": 20.29,
+    "hyoas": 3.65
   },
   "alerts": [
     {
@@ -24,18 +24,18 @@
       "what_it_does_not_mean": "Kein Crash-Signal, kein Verkaufssignal, keine Ampelaenderung.",
       "investment_note": "Bestehende Positionen unveraendert. Neues Kapital ggf. gestaffelt einsetzen.",
       "sources": [],
-      "score": 14.5,
+      "score": 14,
       "score_detail": {
         "asset_relevance": 2,
         "institutional_flows": 4,
         "magnitude": 0,
         "time_window": 1,
         "source_quality": 3,
-        "market_confirmation": 0.5,
+        "market_confirmation": 0,
         "cash_deployment": 4
       },
-      "created_at": "2026-12-21T14:33:53.336Z",
-      "expires_at": "2026-12-28T14:33:53.336Z"
+      "created_at": "2026-12-21T22:25:19.151Z",
+      "expires_at": "2026-12-28T22:25:19.151Z"
     },
     {
       "id": "ef3e9f4f88578a84",
@@ -53,18 +53,18 @@
       "what_it_does_not_mean": "Kein Crash-Signal, kein Verkaufssignal, keine Ampelaenderung.",
       "investment_note": "Bestehende Positionen unveraendert. Neues Kapital ggf. gestaffelt einsetzen.",
       "sources": [],
-      "score": 13.5,
+      "score": 13,
       "score_detail": {
         "asset_relevance": 3,
         "institutional_flows": 2,
         "magnitude": 0,
         "time_window": 1,
         "source_quality": 3,
-        "market_confirmation": 0.5,
+        "market_confirmation": 0,
         "cash_deployment": 4
       },
-      "created_at": "2026-12-21T14:33:53.336Z",
-      "expires_at": "2026-12-28T14:33:53.336Z"
+      "created_at": "2026-12-21T22:25:19.151Z",
+      "expires_at": "2026-12-28T22:25:19.151Z"
     },
     {
       "id": "4d3e3ad668431ee8",
@@ -80,18 +80,18 @@
       "what_it_does_not_mean": "Kein Crash-Signal, kein Verkaufssignal, keine Ampelaenderung.",
       "investment_note": "Bestehende Positionen unveraendert. Neues Kapital ggf. gestaffelt einsetzen.",
       "sources": [],
-      "score": 11.5,
+      "score": 11,
       "score_detail": {
         "asset_relevance": 1,
         "institutional_flows": 2,
         "magnitude": 0,
         "time_window": 1,
         "source_quality": 3,
-        "market_confirmation": 0.5,
+        "market_confirmation": 0,
         "cash_deployment": 4
       },
-      "created_at": "2026-12-21T14:33:53.336Z",
-      "expires_at": "2026-12-28T14:33:53.336Z"
+      "created_at": "2026-12-21T22:25:19.151Z",
+      "expires_at": "2026-12-28T22:25:19.151Z"
     }
   ],
   "noise_filtered": 35,
