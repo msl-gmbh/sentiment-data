@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-21T04:38:37.292Z",
+  "generated_at": "2026-12-21T14:33:53.336Z",
   "highest_level": 3,
-  "cash_deployment": "gestaffelt",
+  "cash_deployment": "normal",
   "existing_positions": "keine_aenderung",
   "market_confirmation": 0.5,
   "hard_data": {
@@ -11,62 +11,6 @@
   },
   "alerts": [
     {
-      "id": "c0b03bd4ddcc4604",
-      "level": 3,
-      "type": "cash_deployment_watch",
-      "label": "Cash-Deployment-Watch",
-      "title": "MSCI Quarterly Rebalancing",
-      "assets": [
-        "Aktien"
-      ],
-      "time_window": "0 Tage",
-      "summary": "Technisches Markt-/Liquiditaetsereignis (MSCI Quarterly Rebalancing) in 0 Tagen. Kann kurzfristig Volatilitaet erzeugen.",
-      "what_it_does_not_mean": "Kein Crash-Signal, kein Verkaufssignal, keine Ampelaenderung.",
-      "investment_note": "Bestehende Positionen unveraendert. Neues Kapital ggf. gestaffelt einsetzen.",
-      "sources": [],
-      "score": 16.5,
-      "score_detail": {
-        "asset_relevance": 2,
-        "institutional_flows": 4,
-        "magnitude": 0,
-        "time_window": 3,
-        "source_quality": 3,
-        "market_confirmation": 0.5,
-        "cash_deployment": 4
-      },
-      "created_at": "2026-12-21T04:38:37.292Z",
-      "expires_at": "2026-12-28T04:38:37.292Z"
-    },
-    {
-      "id": "bc192ddd9f6618f1",
-      "level": 2,
-      "type": "watch",
-      "label": "Watch",
-      "title": "US PCE-Daten",
-      "assets": [
-        "Zinsen",
-        "Aktien",
-        "USD/FX"
-      ],
-      "time_window": "0 Tage",
-      "summary": "Technisches Markt-/Liquiditaetsereignis (US PCE-Daten) in 0 Tagen. Kann kurzfristig Volatilitaet erzeugen.",
-      "what_it_does_not_mean": "Kein Crash-Signal, kein Verkaufssignal, keine Ampelaenderung.",
-      "investment_note": "Bestehende Positionen unveraendert. Neues Kapital ggf. gestaffelt einsetzen.",
-      "sources": [],
-      "score": 15.5,
-      "score_detail": {
-        "asset_relevance": 3,
-        "institutional_flows": 2,
-        "magnitude": 0,
-        "time_window": 3,
-        "source_quality": 3,
-        "market_confirmation": 0.5,
-        "cash_deployment": 4
-      },
-      "created_at": "2026-12-21T04:38:37.292Z",
-      "expires_at": "2026-12-28T04:38:37.292Z"
-    },
-    {
       "id": "2ec985b34a217608",
       "level": 3,
       "type": "cash_deployment_watch",
@@ -75,8 +19,8 @@
       "assets": [
         "Aktien"
       ],
-      "time_window": "10 Tage",
-      "summary": "Technisches Markt-/Liquiditaetsereignis (Quartalsende) in 10 Tagen. Kann kurzfristig Volatilitaet erzeugen.",
+      "time_window": "9 Tage",
+      "summary": "Technisches Markt-/Liquiditaetsereignis (Quartalsende) in 9 Tagen. Kann kurzfristig Volatilitaet erzeugen.",
       "what_it_does_not_mean": "Kein Crash-Signal, kein Verkaufssignal, keine Ampelaenderung.",
       "investment_note": "Bestehende Positionen unveraendert. Neues Kapital ggf. gestaffelt einsetzen.",
       "sources": [],
@@ -90,8 +34,8 @@
         "market_confirmation": 0.5,
         "cash_deployment": 4
       },
-      "created_at": "2026-12-21T04:38:37.292Z",
-      "expires_at": "2026-12-28T04:38:37.292Z"
+      "created_at": "2026-12-21T14:33:53.336Z",
+      "expires_at": "2026-12-28T14:33:53.336Z"
     },
     {
       "id": "ef3e9f4f88578a84",
@@ -104,8 +48,8 @@
         "Aktien",
         "USD/FX"
       ],
-      "time_window": "7 Tage",
-      "summary": "Technisches Markt-/Liquiditaetsereignis (US PCE-Daten) in 7 Tagen. Kann kurzfristig Volatilitaet erzeugen.",
+      "time_window": "6 Tage",
+      "summary": "Technisches Markt-/Liquiditaetsereignis (US PCE-Daten) in 6 Tagen. Kann kurzfristig Volatilitaet erzeugen.",
       "what_it_does_not_mean": "Kein Crash-Signal, kein Verkaufssignal, keine Ampelaenderung.",
       "investment_note": "Bestehende Positionen unveraendert. Neues Kapital ggf. gestaffelt einsetzen.",
       "sources": [],
@@ -119,8 +63,8 @@
         "market_confirmation": 0.5,
         "cash_deployment": 4
       },
-      "created_at": "2026-12-21T04:38:37.292Z",
-      "expires_at": "2026-12-28T04:38:37.292Z"
+      "created_at": "2026-12-21T14:33:53.336Z",
+      "expires_at": "2026-12-28T14:33:53.336Z"
     },
     {
       "id": "4d3e3ad668431ee8",
@@ -131,8 +75,8 @@
       "assets": [
         "Aktien"
       ],
-      "time_window": "10 Tage",
-      "summary": "Technisches Markt-/Liquiditaetsereignis (Monatsende) in 10 Tagen. Kann kurzfristig Volatilitaet erzeugen.",
+      "time_window": "9 Tage",
+      "summary": "Technisches Markt-/Liquiditaetsereignis (Monatsende) in 9 Tagen. Kann kurzfristig Volatilitaet erzeugen.",
       "what_it_does_not_mean": "Kein Crash-Signal, kein Verkaufssignal, keine Ampelaenderung.",
       "investment_note": "Bestehende Positionen unveraendert. Neues Kapital ggf. gestaffelt einsetzen.",
       "sources": [],
@@ -146,107 +90,11 @@
         "market_confirmation": 0.5,
         "cash_deployment": 4
       },
-      "created_at": "2026-12-21T04:38:37.292Z",
-      "expires_at": "2026-12-28T04:38:37.292Z"
-    },
-    {
-      "id": "1d29c2edd72ad3cc",
-      "level": 1,
-      "type": "context",
-      "label": "Kontext",
-      "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
-      "assets": [
-        "Zinsen"
-      ],
-      "time_window": "1-5 Handelstage",
-      "summary": "Relevante Meldung zu Zinsen.",
-      "what_it_does_not_mean": "Kein Crash-Signal, kein Verkaufssignal, keine Ampelaenderung.",
-      "investment_note": "Bestehende Positionen unveraendert. Neues Kapital ggf. gestaffelt einsetzen.",
-      "sources": [
-        {
-          "name": "ecb.europa.eu",
-          "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html"
-        }
-      ],
-      "score": 10,
-      "score_detail": {
-        "asset_relevance": 1,
-        "institutional_flows": 0,
-        "magnitude": 0,
-        "time_window": 3,
-        "source_quality": 3,
-        "market_confirmation": 0.5,
-        "cash_deployment": 2
-      },
-      "created_at": "2026-12-21T04:38:37.292Z",
-      "expires_at": "2026-12-28T04:38:37.292Z"
-    },
-    {
-      "id": "c585132cdfebd6f6",
-      "level": 1,
-      "type": "context",
-      "label": "Kontext",
-      "title": "ECB wage tracker at 2.7% in 2027",
-      "assets": [
-        "Zinsen"
-      ],
-      "time_window": "1-5 Handelstage",
-      "summary": "Relevante Meldung zu Zinsen.",
-      "what_it_does_not_mean": "Kein Crash-Signal, kein Verkaufssignal, keine Ampelaenderung.",
-      "investment_note": "Bestehende Positionen unveraendert. Neues Kapital ggf. gestaffelt einsetzen.",
-      "sources": [
-        {
-          "name": "ecb.europa.eu",
-          "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html"
-        }
-      ],
-      "score": 10,
-      "score_detail": {
-        "asset_relevance": 1,
-        "institutional_flows": 0,
-        "magnitude": 0,
-        "time_window": 3,
-        "source_quality": 3,
-        "market_confirmation": 0.5,
-        "cash_deployment": 2
-      },
-      "created_at": "2026-12-21T04:38:37.292Z",
-      "expires_at": "2026-12-28T04:38:37.292Z"
-    },
-    {
-      "id": "391386488270150d",
-      "level": 1,
-      "type": "context",
-      "label": "Kontext",
-      "title": "ECB selects design for new euro banknotes",
-      "assets": [
-        "Zinsen"
-      ],
-      "time_window": "1-5 Handelstage",
-      "summary": "Relevante Meldung zu Zinsen.",
-      "what_it_does_not_mean": "Kein Crash-Signal, kein Verkaufssignal, keine Ampelaenderung.",
-      "investment_note": "Bestehende Positionen unveraendert. Neues Kapital ggf. gestaffelt einsetzen.",
-      "sources": [
-        {
-          "name": "ecb.europa.eu",
-          "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html"
-        }
-      ],
-      "score": 10,
-      "score_detail": {
-        "asset_relevance": 1,
-        "institutional_flows": 0,
-        "magnitude": 0,
-        "time_window": 3,
-        "source_quality": 3,
-        "market_confirmation": 0.5,
-        "cash_deployment": 2
-      },
-      "created_at": "2026-12-21T04:38:37.292Z",
-      "expires_at": "2026-12-28T04:38:37.292Z"
+      "created_at": "2026-12-21T14:33:53.336Z",
+      "expires_at": "2026-12-28T14:33:53.336Z"
     }
   ],
-  "noise_filtered": 10,
+  "noise_filtered": 35,
   "notifications": {
     "telegram_sent": 0
   }
