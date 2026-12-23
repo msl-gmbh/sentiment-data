@@ -4,23 +4,23 @@
     "value": 84.02,
     "source_url": "ycharts.com",
     "value_date": "2026-07-22",
-    "fetched_date": "2026-12-16",
+    "fetched_date": "2026-12-23",
     "fetched_at": "2026-07-29T09:32:24.610Z",
     "method": "ai_failed",
     "needs_manual": true,
     "last_fail_reason": "kein Wert",
-    "last_fail_at": "2026-12-16T02:42:53.081Z"
+    "last_fail_at": "2026-12-23T14:30:52.081Z"
   },
   "putcall": {
     "value": 0.66,
     "source_url": "ycharts.com",
     "value_date": "2026-07-27",
-    "fetched_date": "2026-12-22",
+    "fetched_date": "2026-12-23",
     "fetched_at": "2026-07-31T09:37:04.196Z",
     "method": "ai_failed",
     "needs_manual": true,
     "last_fail_reason": "kein Wert",
-    "last_fail_at": "2026-12-22T14:42:56.925Z"
+    "last_fail_at": "2026-12-23T14:30:52.081Z"
   },
   "concentration_mag7": {
     "value": 31.5,
