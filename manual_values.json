@@ -15,12 +15,12 @@
     "value": 0.66,
     "source_url": "ycharts.com",
     "value_date": "2026-07-27",
-    "fetched_date": "2026-12-23",
+    "fetched_date": "2026-12-24",
     "fetched_at": "2026-07-31T09:37:04.196Z",
     "method": "ai_failed",
     "needs_manual": true,
     "last_fail_reason": "kein Wert",
-    "last_fail_at": "2026-12-23T14:30:52.081Z"
+    "last_fail_at": "2026-12-24T14:31:20.034Z"
   },
   "concentration_mag7": {
     "value": 31.5,
