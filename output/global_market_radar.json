@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T22:06:35.207Z",
+  "generated_at": "2026-12-29T06:23:12.057Z",
   "highest_level": 3,
   "cash_deployment": "gestaffelt",
   "existing_positions": "keine_aenderung",
@@ -34,8 +34,8 @@
         "market_confirmation": 0,
         "cash_deployment": 4
       },
-      "created_at": "2026-12-28T22:06:35.207Z",
-      "expires_at": "2027-01-04T22:06:35.207Z"
+      "created_at": "2026-12-29T06:23:12.057Z",
+      "expires_at": "2027-01-05T06:23:12.057Z"
     },
     {
       "id": "4d3e3ad668431ee8",
@@ -61,8 +61,8 @@
         "market_confirmation": 0,
         "cash_deployment": 4
       },
-      "created_at": "2026-12-28T22:06:35.207Z",
-      "expires_at": "2027-01-04T22:06:35.207Z"
+      "created_at": "2026-12-29T06:23:12.057Z",
+      "expires_at": "2027-01-05T06:23:12.057Z"
     },
     {
       "id": "4e0d72b8ca09cd58",
@@ -93,8 +93,8 @@
         "market_confirmation": 0,
         "cash_deployment": 2
       },
-      "created_at": "2026-12-28T22:06:35.207Z",
-      "expires_at": "2027-01-04T22:06:35.207Z"
+      "created_at": "2026-12-29T06:23:12.057Z",
+      "expires_at": "2027-01-05T06:23:12.057Z"
     },
     {
       "id": "3b0cbccbc5edfcd5",
@@ -125,8 +125,8 @@
         "market_confirmation": 0,
         "cash_deployment": 2
       },
-      "created_at": "2026-12-28T22:06:35.207Z",
-      "expires_at": "2027-01-04T22:06:35.207Z"
+      "created_at": "2026-12-29T06:23:12.057Z",
+      "expires_at": "2027-01-05T06:23:12.057Z"
     },
     {
       "id": "1d29c2edd72ad3cc",
@@ -157,8 +157,8 @@
         "market_confirmation": 0,
         "cash_deployment": 2
       },
-      "created_at": "2026-12-28T22:06:35.207Z",
-      "expires_at": "2027-01-04T22:06:35.207Z"
+      "created_at": "2026-12-29T06:23:12.057Z",
+      "expires_at": "2027-01-05T06:23:12.057Z"
     },
     {
       "id": "c585132cdfebd6f6",
@@ -189,8 +189,8 @@
         "market_confirmation": 0,
         "cash_deployment": 2
       },
-      "created_at": "2026-12-28T22:06:35.207Z",
-      "expires_at": "2027-01-04T22:06:35.207Z"
+      "created_at": "2026-12-29T06:23:12.057Z",
+      "expires_at": "2027-01-05T06:23:12.057Z"
     },
     {
       "id": "391386488270150d",
@@ -221,8 +221,8 @@
         "market_confirmation": 0,
         "cash_deployment": 2
       },
-      "created_at": "2026-12-28T22:06:35.207Z",
-      "expires_at": "2027-01-04T22:06:35.207Z"
+      "created_at": "2026-12-29T06:23:12.057Z",
+      "expires_at": "2027-01-05T06:23:12.057Z"
     },
     {
       "id": "92273d06fe1ba9a8",
@@ -253,12 +253,12 @@
         "market_confirmation": 0,
         "cash_deployment": 2
       },
-      "created_at": "2026-12-28T22:06:35.207Z",
-      "expires_at": "2027-01-04T22:06:35.207Z"
+      "created_at": "2026-12-29T06:23:12.057Z",
+      "expires_at": "2027-01-05T06:23:12.057Z"
     }
   ],
   "noise_filtered": 26,
   "notifications": {
-    "telegram_sent": 1
+    "telegram_sent": 0
   }
 }
