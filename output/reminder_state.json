@@ -335,5 +335,11 @@
     "sent_at": "2026-12-28T18:27:50.815Z",
     "telegram": true,
     "email": false
+  },
+  "naaim_health:week:2026-W53": {
+    "sent": true,
+    "sent_at": "2026-12-30T15:43:58.831Z",
+    "telegram": true,
+    "email": false
   }
 }
