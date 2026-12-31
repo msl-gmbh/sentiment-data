@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-31T14:01:21.914Z",
+  "generated_at": "2026-12-31T21:14:17.154Z",
   "highest_level": 3,
   "cash_deployment": "normal",
   "existing_positions": "keine_aenderung",
   "market_confirmation": 0,
   "hard_data": {
-    "vix": 15.55,
-    "vix3m": 18.45,
-    "hyoas": 3.51
+    "vix": 16.82,
+    "vix3m": 19.12,
+    "hyoas": 3.56
   },
   "alerts": [
     {
@@ -36,8 +36,8 @@
         "market_confirmation": 0,
         "cash_deployment": 4
       },
-      "created_at": "2026-12-31T14:01:21.914Z",
-      "expires_at": "2027-01-07T14:01:21.914Z"
+      "created_at": "2026-12-31T21:14:17.154Z",
+      "expires_at": "2027-01-07T21:14:17.154Z"
     },
     {
       "id": "47a50aacb8b879dc",
@@ -65,8 +65,8 @@
         "market_confirmation": 0,
         "cash_deployment": 4
       },
-      "created_at": "2026-12-31T14:01:21.914Z",
-      "expires_at": "2027-01-07T14:01:21.914Z"
+      "created_at": "2026-12-31T21:14:17.154Z",
+      "expires_at": "2027-01-07T21:14:17.154Z"
     },
     {
       "id": "a9cdff8e8b82ab17",
@@ -92,12 +92,12 @@
         "market_confirmation": 0,
         "cash_deployment": 4
       },
-      "created_at": "2026-12-31T14:01:21.914Z",
-      "expires_at": "2027-01-07T14:01:21.914Z"
+      "created_at": "2026-12-31T21:14:17.154Z",
+      "expires_at": "2027-01-07T21:14:17.154Z"
     }
   ],
   "noise_filtered": 35,
   "notifications": {
-    "telegram_sent": 1
+    "telegram_sent": 0
   }
 }
